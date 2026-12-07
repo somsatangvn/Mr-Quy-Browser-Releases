@@ -8,8 +8,8 @@ Phiên bản phát hành mới nhất: **v2.0.6** (v2.0.6)
 
 | Hệ điều hành | Bộ cài đặt | Mã kiểm tra toàn vẹn SHA-256 |
 | :--- | :--- | :--- |
-| **Windows 11 / 10 (64-bit .exe)** | [Tải bộ cài .exe (Mr-Quy-Browser_2.0.5_x64-setup.exe)](https://github.com/somsatangvn/Mr-Quy-Browser-Releases/releases/download/v2.0.6/Mr-Quy-Browser_2.0.5_x64-setup.exe) | `064540b9d220ba082646bc6260249ce8b35e1d6ecef528cf06fec39f2f938d1d` |
-| **Windows Doanh nghiệp (.msi)** | [Tải gói .msi (Mr-Quy-Browser_2.0.5_x64_en-US.msi)](https://github.com/somsatangvn/Mr-Quy-Browser-Releases/releases/download/v2.0.6/Mr-Quy-Browser_2.0.5_x64_en-US.msi) | `80f03c45c4615cbf54f22c0176bc46821d2cbd56cd558fb0aa693ad9414af1bc` |
+| **Windows 11 / 10 (64-bit .exe)** | [Tải bộ cài .exe (Mr-Quy-Browser_2.0.6_x64-setup.exe)](https://github.com/somsatangvn/Mr-Quy-Browser-Releases/releases/download/v2.0.6/Mr-Quy-Browser_2.0.6_x64-setup.exe) | `dec93e54ac4f969eefc0a50a654b5cbd860b5f6c9092d4c60c145424be1f27a8` |
+| **Windows Doanh nghiệp (.msi)** | [Tải gói .msi (Mr-Quy-Browser_2.0.6_x64_en-US.msi)](https://github.com/somsatangvn/Mr-Quy-Browser-Releases/releases/download/v2.0.6/Mr-Quy-Browser_2.0.6_x64_en-US.msi) | `e96f2172e1986543a7bb31ebe772d43eaa1d9c567054dfe144c17ef43b5849c3` |
 
 ## Kênh cập nhật tự động (SHA-256 + Ed25519)
 
