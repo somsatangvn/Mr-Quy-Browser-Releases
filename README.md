@@ -1,6 +1,6 @@
 # Mr Quy Browser — Kênh Tải Bộ Cài & Cập Nhật Tự Động Chính Thức
 
-Phiên bản phát hành mới nhất: **v3.8.3** (v3.8.3)
+Phiên bản phát hành mới nhất: **v3.8.4** (v3.8.4)
 
 > Kho lưu trữ này chỉ chứa bộ cài đặt đã đóng gói và siêu dữ liệu chữ ký số phục vụ cập nhật tự động (không chứa mã nguồn nội bộ).
 
@@ -8,7 +8,7 @@ Phiên bản phát hành mới nhất: **v3.8.3** (v3.8.3)
 
 | Hệ điều hành | Bộ cài đặt | Mã kiểm tra toàn vẹn SHA-256 |
 | :--- | :--- | :--- |
-| **macOS (Apple Silicon & Intel)** | [Tải bộ cài .dmg (Mr-Quy-Browser_3.8.3_universal.dmg)](https://github.com/somsatangvn/Mr-Quy-Browser-Releases/releases/download/v3.8.3/Mr-Quy-Browser_3.8.3_universal.dmg) | `2afd704cab18231c38181bed746e85ed3602cda56e78539854d059f0e53d5b12` |
+| **macOS (Apple Silicon & Intel)** | [Tải bộ cài .dmg (Mr-Quy-Browser_3.8.4_universal.dmg)](https://github.com/somsatangvn/Mr-Quy-Browser-Releases/releases/download/v3.8.4/Mr-Quy-Browser_3.8.4_universal.dmg) | `a5c285ae9b2752d6fbf62a2f44712530c49a8a1d6dd6974707fd72c182e1ea30` |
 
 ## Kênh cập nhật tự động (SHA-256 + Ed25519)
 
