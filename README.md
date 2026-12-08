@@ -8,7 +8,7 @@ Phiên bản phát hành mới nhất: **v4.0.0** (v4.0.0)
 
 | Hệ điều hành | Bộ cài đặt | Mã kiểm tra toàn vẹn SHA-256 |
 | :--- | :--- | :--- |
-| **macOS (Apple Silicon & Intel)** | [Tải bộ cài .dmg (Mr-Quy-Browser_4.0.0_universal.dmg)](https://github.com/somsatangvn/Mr-Quy-Browser-Releases/releases/download/v4.0.0/Mr-Quy-Browser_4.0.0_universal.dmg) | `8ccb134462d237396ad34e62ac67086db908621cb637161049964bf1594ac021` |
+| **macOS (Apple Silicon & Intel)** | [Tải bộ cài .dmg (Mr-Quy-Browser_4.0.0_universal.dmg)](https://github.com/somsatangvn/Mr-Quy-Browser-Releases/releases/download/v4.0.0/Mr-Quy-Browser_4.0.0_universal.dmg) | `127d44110f54e181fa176b01c6581e6e423c7623b6e2898300738cf99402dc60` |
 | **Windows 11 / 10 (64-bit .exe)** | [Tải bộ cài .exe (Mr-Quy-Browser_4.0.0_x64-setup.exe)](https://github.com/somsatangvn/Mr-Quy-Browser-Releases/releases/download/v4.0.0/Mr-Quy-Browser_4.0.0_x64-setup.exe) | `cecbb0dce616c389b72a3b20a85040424a88b5dde20ac485c14ccbce31ae1d90` |
 | **Windows Doanh nghiệp (.msi)** | [Tải gói .msi (Mr-Quy-Browser_4.0.0_x64_en-US.msi)](https://github.com/somsatangvn/Mr-Quy-Browser-Releases/releases/download/v4.0.0/Mr-Quy-Browser_4.0.0_x64_en-US.msi) | `085ae91253730a7ecffa03ae03086953efc8cc10748cdb0c75f4a4fc349c7081` |
 
